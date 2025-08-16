@@ -27,4 +27,3 @@ This project explores Netflix’s content library using Tableau to uncover patte
 ## Dashboard Preview
 <img width="1897" height="972" alt="Screenshot 2025-08-16 122537" src="https://github.com/user-attachments/assets/b11f3775-0a0f-4950-a824-86716e7238d1" />
 
-[Portfolio](https://your-portfolio-link.com) | [LinkedIn](https://linkedin.com/in/your-link) | [Email](mailto:your-email@example.com)
